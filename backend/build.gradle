@@ -137,8 +137,8 @@ dependencies {
     implementation('io.pyroscope:otel:2.1.4') {
         exclude group: 'io.pyroscope', module: 'agent'
     }
-    compileOnly 'io.pyroscope:agent:2.9.2'
-    testRuntimeOnly 'io.pyroscope:agent:2.9.2'
+    compileOnly 'io.pyroscope:agent:2.10.0'
+    testRuntimeOnly 'io.pyroscope:agent:2.10.0'
     implementation("net.dv8tion:JDA:6.7.0") {
         exclude module: 'opus-java'
     }
